@@ -1,0 +1,40 @@
+# Compilación y Binarios
+bin/
+obj/
+lib/
+build/
+
+# Compiled Object files
+*.slo
+*.lo
+*.o
+*.obj
+
+
+# Archivos generados por CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+install/
+
+# Archivos de depuración y ejecutables específicos
+*.exe
+*.out
+*.app
+*.pdb
+
+# SFML / Dependencias (si las descargas localmente en el proyecto)
+# Solo ignora esto si no quieres que otros descarguen tus .dll o .so
+*.so
+*.dll
+*.dylib
+
+# Archivos de configuración de editores (Opcional)
+.vscode/
+.idea/
+*.user
+*.sln
+*.vcxproj
+
+*.txt
